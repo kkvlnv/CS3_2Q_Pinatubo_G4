@@ -1,4 +1,5 @@
 # Angelo Derick M. Navarro
+from Cara import Song
 
 class Playlist:
     def __init__(self, name="My Playlist"):
